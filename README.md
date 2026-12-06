@@ -4,11 +4,9 @@
 |:---|:---|
 | Estudiante | Isnayana Hernandez |
 | Cédula | 8-1044-359 |
-| Estudiante 2 | [Completar si corresponde] |
-| Cédula | [Completar] |
 | Grupo | 1S3122 |
 | Docente | Irina Fong |
-| Fecha | [Fecha de entrega] |
+| Fecha | 26-11-2026 |
 
 ---
 
@@ -75,7 +73,8 @@ crud_json_fetch/
 
 Los cinco archivos de código corresponden a la estructura original. La carpeta `evidencias` y el README se incorporan para documentar el repositorio.
 
-![Estructura del proyecto](evidencias/01-estructura.png)
+<img width="470" height="267" alt="image" src="https://github.com/user-attachments/assets/6ab4ef7c-eed9-42cd-a584-fd66b02f2518" />
+
 
 *Figura 3.1. Organización de los archivos en Visual Studio Code.*
 
@@ -119,11 +118,13 @@ CREATE TABLE productos (
 );
 ```
 
-![Sentencia SQL](evidencias/02-sql-creacion.png)
+<img width="975" height="476" alt="image" src="https://github.com/user-attachments/assets/2f2eb992-a466-4fc1-85eb-b3c78c073e37" />
+
 
 *Figura 4.1. Creación de la tabla con los cinco campos solicitados.*
 
-![Resultado SQL](evidencias/03-sql-exito.png)
+<img width="975" height="502" alt="image" src="https://github.com/user-attachments/assets/0d0ae2d7-9fba-43ab-8698-e8f8cc4f8b56" />
+
 
 *Figura 4.2. Ejecución correcta de la sentencia de creación.*
 
@@ -225,15 +226,18 @@ Bootstrap y SweetAlert2 se cargan mediante CDN, por lo que se requiere conexión
 
 Se ingresó el producto P001, Pantalla, con precio de $25.00 y cantidad de 10 unidades. La aplicación confirmó el registro mediante SweetAlert2 y mostró una alerta de Bootstrap junto con la fila incorporada.
 
-![Formulario con los datos del primer producto.](evidencias/04-formulario-registro.png)
+<img width="975" height="486" alt="image" src="https://github.com/user-attachments/assets/f55f74b2-2730-4c29-b171-cec06ad44517" />
+
 
 *Figura 5.1. Formulario con los datos del primer producto.*
 
-![Ventana emergente de registro exitoso.](evidencias/05-registro-exitoso.png)
+<img width="975" height="474" alt="image" src="https://github.com/user-attachments/assets/919a7ef1-fee9-4bab-b3a9-86b2732a7b3d" />
+
 
 *Figura 5.2. Ventana emergente de registro exitoso.*
 
-![Alerta de Bootstrap y producto incorporado a la tabla.](evidencias/06-alerta-bootstrap.png)
+<img width="975" height="284" alt="image" src="https://github.com/user-attachments/assets/f24f579c-c351-4f2b-b237-e892d8227952" />
+
 
 *Figura 5.3. Alerta de Bootstrap y producto incorporado a la tabla.*
 
@@ -242,11 +246,13 @@ Se ingresó el producto P001, Pantalla, con precio de $25.00 y cantidad de 10 un
 
 Se registraron cinco productos: Pantalla, Mouse, Teclado, Memoria USB y Audífonos. Se comprobó su almacenamiento desde la pestaña Examinar de phpMyAdmin.
 
-![Listado de los cinco productos registrados.](evidencias/07-listado.png)
+<img width="975" height="381" alt="image" src="https://github.com/user-attachments/assets/d104a8ec-163d-417f-a0dd-615cc2e90619" />
+
 
 *Figura 5.4. Listado de los cinco productos registrados.*
 
-![Registros almacenados en la tabla productos.](evidencias/08-mysql.png)
+<img width="975" height="456" alt="image" src="https://github.com/user-attachments/assets/a2f7b54d-af86-4dca-8932-5bdaf3465bd5" />
+
 
 *Figura 5.5. Registros almacenados en la tabla productos.*
 
@@ -255,15 +261,18 @@ Se registraron cinco productos: Pantalla, Mouse, Teclado, Memoria USB y Audífon
 
 Se seleccionó el producto P003, Teclado. El formulario cargó sus datos y cambió al modo Modificar. Se actualizó a Teclado Mecánico, con precio de $45.00 y cantidad de 15 unidades.
 
-![Formulario en modo modificación con los datos originales.](evidencias/09-formulario-edicion.png)
+<img width="975" height="358" alt="image" src="https://github.com/user-attachments/assets/208702a2-7e92-4e19-9187-a94fd9161156" />
+
 
 *Figura 5.6. Formulario en modo modificación con los datos originales.*
 
-![Nuevos datos antes de actualizar.](evidencias/10-datos-modificados.png)
+<img width="975" height="347" alt="image" src="https://github.com/user-attachments/assets/2fd6fa89-d84d-4158-9f06-0601ff88cab3" />
+
 
 *Figura 5.7. Nuevos datos antes de actualizar.*
 
-![Confirmación de actualización exitosa.](evidencias/11-actualizacion-exitosa.png)
+<img width="975" height="440" alt="image" src="https://github.com/user-attachments/assets/04b8c3d7-f278-4c07-a821-bdd58745574b" />
+
 
 *Figura 5.8. Confirmación de actualización exitosa.*
 
@@ -272,19 +281,23 @@ Se seleccionó el producto P003, Teclado. El formulario cargó sus datos y cambi
 
 Se comprobó la búsqueda por código P002 y por nombre Pantalla. También se buscó Impresora antes de registrarla; la aplicación informó que no había resultados.
 
-![Ingreso del criterio de búsqueda.](evidencias/12-buscador.png)
+<img width="975" height="330" alt="image" src="https://github.com/user-attachments/assets/d7c577c1-535a-48b0-97d6-bb5671e05b05" />
+
 
 *Figura 5.9. Ingreso del criterio de búsqueda.*
 
-![Búsqueda por código P002: Mouse.](evidencias/13-busqueda-codigo.png)
+<img width="975" height="248" alt="image" src="https://github.com/user-attachments/assets/40c34df9-bdb7-495b-8832-3bbf6a5e716d" />
+
 
 *Figura 5.10. Búsqueda por código P002: Mouse.*
 
-![Búsqueda por nombre: Pantalla.](evidencias/14-busqueda-nombre.png)
+<img width="975" height="228" alt="image" src="https://github.com/user-attachments/assets/c8b1bbe1-537a-4f77-9850-87fe3323500f" />
+
 
 *Figura 5.11. Búsqueda por nombre: Pantalla.*
 
-![Alerta informativa cuando no existen coincidencias.](evidencias/15-sin-resultados.png)
+<img width="975" height="259" alt="image" src="https://github.com/user-attachments/assets/feb6640c-053d-45f8-adab-4e0dcc13bfe8" />
+
 
 *Figura 5.12. Alerta informativa cuando no existen coincidencias.*
 
@@ -293,15 +306,18 @@ Se comprobó la búsqueda por código P002 y por nombre Pantalla. También se bu
 
 Se probó el formulario vacío, un precio igual a cero y una cantidad que incumple el mínimo de registro. JavaScript rechazó las entradas y presentó mensajes de advertencia.
 
-![Validación de campos obligatorios.](evidencias/16-campos-vacios.png)
+<img width="975" height="402" alt="image" src="https://github.com/user-attachments/assets/1bcb1787-9f81-47c1-a9ac-e7e408f3abcb" />
+
 
 *Figura 5.13. Validación de campos obligatorios.*
 
-![Rechazo de un precio que no es mayor que cero.](evidencias/17-precio-invalido.png)
+<img width="975" height="389" alt="image" src="https://github.com/user-attachments/assets/cdb162c7-ba07-487f-94dd-f49158e2f35a" />
+
 
 *Figura 5.14. Rechazo de un precio que no es mayor que cero.*
 
-![Validación de la cantidad mínima al registrar.](evidencias/18-cantidad-invalida.png)
+<img width="975" height="438" alt="image" src="https://github.com/user-attachments/assets/31af18b3-ed2c-465e-9744-115953b647b7" />
+
 
 *Figura 5.15. Validación de la cantidad mínima al registrar.*
 
@@ -310,15 +326,18 @@ Se probó el formulario vacío, un precio igual a cero y una cantidad que incump
 
 Se editó el producto P002, Mouse, para establecer su cantidad en cero. La actualización fue aceptada y el registro permaneció visible en la tabla, conforme a la regla de negocio.
 
-![Formulario de edición con cantidad cero.](evidencias/19-editar-agotado.png)
+<img width="975" height="448" alt="image" src="https://github.com/user-attachments/assets/5d2e446f-cadc-43c6-9909-beb7ae9fe0b3" />
+
 
 *Figura 5.16. Formulario de edición con cantidad cero.*
 
-![Confirmación de actualización del producto.](evidencias/20-agotado-exito.png)
+<img width="975" height="437" alt="image" src="https://github.com/user-attachments/assets/3ec7a88e-dacd-4460-8fb7-9200a87ae078" />
+
 
 *Figura 5.17. Confirmación de actualización del producto.*
 
-![Listado que conserva Mouse con cantidad cero.](evidencias/21-inventario-agotado.png)
+<img width="975" height="352" alt="image" src="https://github.com/user-attachments/assets/df69e1be-1db6-4943-b2c0-12e3bb196fef" />
+
 
 *Figura 5.18. Listado que conserva Mouse con cantidad cero.*
 
@@ -327,23 +346,27 @@ Se editó el producto P002, Mouse, para establecer su cantidad en cero. La actua
 
 Se abrió Chrome DevTools con F12 y se seleccionó Network → Fetch/XHR. Durante el registro de P006, Impresora, se observaron las solicitudes al controlador y su respuesta.
 
-![Formulario y panel Network antes de enviar la solicitud.](evidencias/22-network-inicial.png)
+<img width="975" height="485" alt="image" src="https://github.com/user-attachments/assets/9fb29f2d-6e3e-4e5b-a18e-b75dc1891015" />
 
 *Figura 5.19. Formulario y panel Network antes de enviar la solicitud.*
 
-![Registro exitoso y solicitudes Fetch visibles.](evidencias/23-network-registro.png)
+<img width="975" height="479" alt="image" src="https://github.com/user-attachments/assets/af0cb73f-c57b-47d8-a948-03a507fb0b60" />
+
 
 *Figura 5.20. Registro exitoso y solicitudes Fetch visibles.*
 
-![Encabezados de la solicitud POST y estado HTTP 200.](evidencias/24-headers.png)
+<img width="975" height="484" alt="image" src="https://github.com/user-attachments/assets/bbaa2553-eb09-43b8-8832-c81bec936551" />
+
 
 *Figura 5.21. Encabezados de la solicitud POST y estado HTTP 200.*
 
-![Payload con los campos enviados mediante FormData.](evidencias/25-payload.png)
+<img width="975" height="478" alt="image" src="https://github.com/user-attachments/assets/5c9473b7-4438-4601-9975-6dc876c106b0" />
+
 
 *Figura 5.22. Payload con los campos enviados mediante FormData.*
 
-![Respuesta JSON con success, message, accion y errors.](evidencias/26-respuesta-json.png)
+<img width="975" height="895" alt="image" src="https://github.com/user-attachments/assets/9768f05d-c938-41fb-89f7-2c78c46d5ea0" />
+
 
 *Figura 5.23. Respuesta JSON con success, message, accion y errors.*
 
@@ -352,7 +375,7 @@ Se abrió Chrome DevTools con F12 y se seleccionó Network → Fetch/XHR. Durant
 
 Desde la consola se envió directamente una solicitud POST con el código P007, precio -20 y cantidad 0, sin pasar por las validaciones del formulario. El servidor respondió con HTTP 422, `success: false` y la propiedad `errors`, demostrando que el rechazo también se realiza en PHP.
 
-![Solicitud directa y respuesta HTTP 422 en la consola.](evidencias/27-validacion-servidor.png)
+<img width="973" height="716" alt="image" src="https://github.com/user-attachments/assets/3d04aae2-82f9-4375-bc29-3b519ab4bba1" />
 
 *Figura 5.24. Solicitud directa y respuesta HTTP 422 en la consola.*
 
